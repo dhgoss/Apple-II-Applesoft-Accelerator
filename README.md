@@ -1,7 +1,7 @@
 # Apple-II-Applesoft-Accelerator
 RP2350 Applesoft BASIC accelerator firmware for the Apple II and A2Pico2Lite, with native mode and ProDOS support.  Write high speed graphics games and apps in BASIC with the power of the Raspberry Pi RP2350 dual Arm Cortex‑M33 core microcontroller on your      Apple ][!
 What is it?
-The Applesoft Accelerator is replacement firmware for the A2Pico2Lite Apple II peripheral card with a Raspberry Pi Pico 2 (RP2350). It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.
+The Applesoft Accelerator is firmware for the A2Pico2Lite Apple II peripheral card. It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.
 
 Enter accelerator mode with PR#n (where n is the card's slot). Enter NATIVE to return to the original Apple II Applesoft BASIC. A distinctive inverse > cursor indicates accelerated mode. No changes to the Apple II motherboard or its Applesoft ROM are required when using the supported card.
 Features
