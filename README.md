@@ -4,7 +4,7 @@ What is it?
 The Applesoft Accelerator is firmware for the A2Pico2Lite Apple II peripheral card. It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.  Write high speed games and programs in Applesoft BASIC with speeds that were only possible before with 6502 assembly. 
 
 Enter accelerator mode with PR#n (where n is the card's slot). Enter NATIVE to return to the original Apple II Applesoft BASIC. A distinctive inverse > cursor indicates accelerated mode. No changes to the Apple II motherboard or its Applesoft ROM are required when using the supported card.
-Features
+Features:
 - Accelerated BASIC expressions, variables, arrays, strings and program control flow.
 - Real Apple II text, low-resolution and high-resolution graphics, with optimized screen transfers.
 - Native keyboard and speaker support, including the BASIC error bell.
@@ -13,7 +13,9 @@ Features
 - Program synchronization between native Applesoft and the accelerator, including relocated BASIC programs.
 - Automatic preservation of the current program in Pico flash; disk saves provide separate backups.
 - Built-in HELP, BENCH and VERSION commands.
+- 
 Hardware and requirements
+
 - A slot-equipped Apple II-family computer (Apple II/II+, IIe or IIgs are intended targets)
 - An A2Pico2Lite card. Can be purchased here: https://jcm-1.com/product/a2pico2lite-multi-function-card/ or https://apple2.co.uk/Products#a2pico2lite-smd
 - A USB data cable and a computer for installing firmware.
