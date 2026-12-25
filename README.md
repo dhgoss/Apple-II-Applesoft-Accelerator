@@ -36,6 +36,7 @@ Quick start
    This prints the numbers 1 through 5 and their squares. Back up your existing program before entering these example lines; they replace lines with the same numbers.
 7. Use BENCH to explore accelerator performance and NATIVE to return to the native command prompt.
 The accelerator autosaves edits to flash. NEW, LOAD, IMPORT and EXPORT can replace program contents. Save important work to a separate disk file before switching or experimenting.
+   All AppleSoft BASIC commands should be supported.
 
 Everyday commands
 Command	Action
