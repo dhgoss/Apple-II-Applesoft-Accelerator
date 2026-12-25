@@ -14,8 +14,8 @@ Features
 - Automatic preservation of the current program in Pico flash; disk saves provide separate backups.
 - Built-in HELP, BENCH and VERSION commands.
 Hardware and requirements
-- A slot-equipped Apple II-family computer (Apple II/II+, IIe or IIgs are intended targets; see [compatibility notes](docs/COMPATIBILITY.md)).
-- An A2Pico2Lite card with Raspberry Pi Pico 2 / RP2350. This firmware is built for PICO_BOARD=pico2; it is not for the original RP2040 Pico or an arbitrary RP2350 board.
+- A slot-equipped Apple II-family computer (Apple II/II+, IIe or IIgs are intended targets)
+- An A2Pico2Lite card. Can be purchased here: https://jcm-1.com/product/a2pico2lite-multi-function-card/ or https://apple2.co.uk/Products#a2pico2lite-smd
 - A USB data cable and a computer for installing firmware.
 - ProDOS with BASIC.SYSTEM for the supported disk commands; a working disk controller or equivalent storage device, such as Floppy Emu connected to a compatible controller.
 Hardware design and interface library: Oliver Schmidt's A2Pico project. Follow the hardware project's assembly and electrical instructions. A bare Pico 2 must not be connected directly to the Apple II bus.
