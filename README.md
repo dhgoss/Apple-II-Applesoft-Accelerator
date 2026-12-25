@@ -59,9 +59,9 @@ flowchart LR
     C --> E[Pico flash autosave]
     B <-->|Native memory and services| F[Apple II keyboard / video / speaker / disk]
 ```
-The Pico 2 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock; this is above the Pico 2's nominal 150 MHz clock, so stability should be checked on each board. See [compatibility notes](docs/COMPATIBILITY.md).
+The Pico 2 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock; this is above the Pico 2's nominal 150 MHz clock, so stability should be checked on each board. 
 Release status: R24.43.8
-This is a hardware-tested development release. The developer reports that the test-suite program launch issue and repeated CATALOG operation now work. The earlier revisions passed the numeric, string and ONERR tests and corrected STOP diagnostics and slot-6 disk boot. The complete test suite should be rerun on each supported machine and card configuration; full ROM-token and all-slot compatibility is not yet independently certified.
+This is a hardware-tested development release. 
 - [Release notes](docs/RELEASE_R24.43.8.md)
 - [Recorded host regression results](docs/R24.43.8_test_results.txt)
 - [Build instructions](docs/BUILD.md)
