@@ -13,7 +13,7 @@ Features:
 - Program synchronization between native Applesoft and the accelerator, including relocated BASIC programs.
 - Automatic preservation of the current program in Pico flash; disk saves provide separate backups.
 - Built-in HELP, BENCH and VERSION commands.
-- 
+  
 Hardware and requirements
 
 - A slot-equipped Apple II-family computer (Apple II/II+, IIe or IIgs are intended targets)
@@ -36,5 +36,5 @@ The accelerator autosaves edits to flash. NEW, LOAD, IMPORT and EXPORT can repla
 
 The RP2350 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock so it's BASIC interpreter is much faster than the 1MHz 6502. 
 
-Feedback and contributions
+Feedback and contributions:
 Please report issues through this repository's Issues tab. Include firmware version (VERSION), Apple II model, card and slot, disk operating system, storage device, exact commands or minimal BASIC program, expected native behavior, and actual accelerator behavior. Screenshots of errors and comparative BENCH results are welcome.
