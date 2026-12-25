@@ -1,7 +1,7 @@
 # Apple-II-Applesoft-Accelerator
 RP2350 Applesoft BASIC accelerator firmware for the Apple II and A2Pico2Lite, with native mode and ProDOS support.  Write high speed graphics games and apps in BASIC with the power of the Raspberry Pi RP2350 dual Arm Cortex‑M33 core microcontroller on your      Apple ][!
 What is it?
-The Applesoft Accelerator is firmware for the A2Pico2Lite Apple II peripheral card. It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.
+The Applesoft Accelerator is firmware for the A2Pico2Lite Apple II peripheral card. It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.  Write high speed games and programs in Applesoft BASIC with speeds that were only possible before with 6502 assembly. 
 
 Enter accelerator mode with PR#n (where n is the card's slot). Enter NATIVE to return to the original Apple II Applesoft BASIC. A distinctive inverse > cursor indicates accelerated mode. No changes to the Apple II motherboard or its Applesoft ROM are required when using the supported card.
 Features
@@ -18,7 +18,7 @@ Hardware and requirements
 - An A2Pico2Lite card. Can be purchased here: https://jcm-1.com/product/a2pico2lite-multi-function-card/ or https://apple2.co.uk/Products#a2pico2lite-smd
 - A USB data cable and a computer for installing firmware.
 - ProDOS with BASIC.SYSTEM for the supported disk commands; a working disk controller or equivalent storage device, such as Floppy Emu connected to a compatible controller.
-Hardware design and interface library: Oliver Schmidt's A2Pico project. Follow the hardware project's assembly and electrical instructions. A bare Pico 2 must not be connected directly to the Apple II bus.
+
 Quick start
 1. Back up BASIC programs and any existing firmware before changing the card. Power off the Apple II and remove the card before USB flashing.
 2. Download [RP2350_R24.43.8.UF2](downloads/RP2350_R24.43.8.UF2?raw=true).
