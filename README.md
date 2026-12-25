@@ -26,46 +26,13 @@ Quick start
 4. Disconnect USB. With the Apple II powered off, install the card in an available supported slot. Slots 1, 2, 4, 5 and 7 are good starting choices; avoid slot 3 on IIe/IIgs, and leave slot 6 free if it contains your disk controller. On IIgs, configure the corresponding slot for the external card where applicable.
 5. Power on the Apple II, boot ProDOS if disk access is needed, and enter PR#n at the native Applesoft prompt, substituting your card's actual slot number. For example, for slot 7:
    PR#7
-6. Enter a few BASIC statements to check operation.  For example, write a short For Next loop with Print to see how fast the accelerator speeds up execution.  For example, a For Next loop counting to 1000 takes several seconds in native Applesoft but is almost instantaneous in accelerated mode. 
-   VERSION
-   HELP
-   10 FOR I=1 TO 5
-   20 PRINT I,I*I
-   30 NEXT I
-   RUN
-   This prints the numbers 1 through 5 and their squares. Back up your existing program before entering these example lines; they replace lines with the same numbers.
+6. Enter a few BASIC statements to check operation.  For example, write a short program with a For Next loop with Print to see how fast the accelerator speeds up execution.  For example, a For Next loop counting to 1000 takes several seconds in native Applesoft but is almost instantaneous in accelerated mode. Look at the sample disk in Assets for examples of games and demos that demonstrate examples of what is possible when using the accelerator.   
 7. Use BENCH to explore accelerator performance and NATIVE to return to the native command prompt.
 The accelerator autosaves edits to flash. NEW, LOAD, IMPORT and EXPORT can replace program contents. Save important work to a separate disk file before switching or experimenting.
-   All AppleSoft BASIC commands should be supported.
 
-Everyday commands
-Command	Action
-HELP / HELP BASIC / HELP DISK / HELP MODE	On-screen command guides
-VERSION	Firmware version
-BENCH	Built-in speed tests
-LIST / RUN / CONT	List, run and continue BASIC programs
-CATALOG / CAT	ProDOS directory listing
-LOAD GAME / SAVE GAME / RUN GAME	ProDOS BASIC program files
-IMPORT / EXPORT	Copy native program to accelerator / accelerator program to native memory
-NATIVE	Return to native Applesoft
-PR#6	Boot a disk controller in slot 6, when it is not the accelerator
-MONITOR	Enter the Apple II machine-language monitor
-See the [full command reference](docs/COMMANDS.md) for syntax, examples and limitations. The firmware's current HELP MODE uses slot 7 as its example; replace it with your actual slot number.
-How it works
-```mermaid
-flowchart LR
-    A[Apple II 6502 / bus] <-->|Slot ROM and mailbox| B[A2Pico2Lite / RP2350]
-    B --> C[Applesoft interpreter]
-    C --> D[Program and variables]
-    C --> E[Pico flash autosave]
-    B <-->|Native memory and services| F[Apple II keyboard / video / speaker / disk]
-```
-The Pico 2 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock; this is above the Pico 2's nominal 150 MHz clock, so stability should be checked on each board. 
-Release status: R24.43.8
-This is a hardware-tested development release. 
-- [Release notes](docs/RELEASE_R24.43.8.md)
-- [Recorded host regression results](docs/R24.43.8_test_results.txt)
-- [Build instructions](docs/BUILD.md)
-- [Browse source code](source/)
+     All AppleSoft commands should be supported.  In addition, while in accelerator mode you can type HELP / HELP BASIC / HELP DISK / HELP MODE	On-screen command guides.  VERSION will tell you the current version you are using and BENCH will show you the built in speed tests.  Switching back to native AppleSoft is NATIVE and starting the accelerator again is booting PR#n.
+   How does it work?  
+The RP2350 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock so it's BASIC interpreter is much faster than the 1MHz 6502. 
+
 Feedback and contributions
 Please report issues through this repository's Issues tab. Include firmware version (VERSION), Apple II model, card and slot, disk operating system, storage device, exact commands or minimal BASIC program, expected native behavior, and actual accelerator behavior. Screenshots of errors and comparative BENCH results are welcome.
