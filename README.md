@@ -21,7 +21,7 @@ Hardware and requirements
 
 Quick start
 1. Back up BASIC programs and any existing firmware before changing the card. Power off the Apple II and remove the card before USB flashing.
-2. Download [RP2350_R24.43.8.UF2](downloads/RP2350_R24.43.8.UF2?raw=true).
+2. Download https://github.com/dhgoss/Apple-II-Applesoft-Accelerator/releases/tag/RP2350_R24.43.8.UF2
 3. Hold the Pico 2 BOOTSEL button while connecting USB to the computer. Release it when the removable boot drive appears. Copy the UF2 onto that drive. It should eject/restart automatically.
 4. Disconnect USB. With the Apple II powered off, install the card in an available supported slot. Slots 1, 2, 4, 5 and 7 are good starting choices; avoid slot 3 on IIe/IIgs, and leave slot 6 free if it contains your disk controller. On IIgs, configure the corresponding slot for the external card where applicable.
 5. Power on the Apple II, boot ProDOS if disk access is needed, and enter PR#n at the native Applesoft prompt, substituting your card's actual slot number. For example, for slot 7:
