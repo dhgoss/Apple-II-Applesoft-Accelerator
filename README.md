@@ -18,6 +18,7 @@ Hardware and requirements
 
 - A slot-equipped Apple II-family computer (Apple II/II+, IIe or IIgs are intended targets)
 - An A2Pico2Lite card. Can be purchased here: https://jcm-1.com/product/a2pico2lite-multi-function-card/ or https://apple2.co.uk/Products#a2pico2lite-smd
+- You can also purchase a preprogrammed and tested card from me here: https://www.ebay.com/itm/900200028227
 - A USB data cable and a computer for installing firmware.
 - ProDOS with BASIC.SYSTEM for the supported disk commands; a working disk controller or equivalent storage device, such as Floppy Emu connected to a compatible controller.
 
