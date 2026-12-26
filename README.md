@@ -28,7 +28,7 @@ Quick start
 4. Disconnect USB. With the Apple II powered off, install the card in an available supported slot. Slots 1, 2, 4, 5 and 7 are good starting choices; avoid slot 3 on IIe/IIgs, and leave slot 6 free if it contains your disk controller. On IIgs, configure the corresponding slot for the external card where applicable.
 5. Power on the Apple II, boot ProDOS if disk access is needed, and enter PR#n at the native Applesoft prompt, substituting your card's actual slot number. For example, for slot 7:
    PR#7
-6. Enter a few BASIC statements to check operation.  For example, write a short program with a For Next loop with Print to see how fast the accelerator speeds up execution.  For example, a For Next loop counting to 1000 takes several seconds in native Applesoft but is almost instantaneous in accelerated mode. Look at the sample disk in Assets for examples of games and demos that demonstrate examples of what is possible when using the accelerator.   
+6. Enter a few BASIC statements to check operation.  For example, write a short program with a For Next loop with Print to see how fast the accelerator speeds up execution.  For example, a For Next loop counting to 1000 takes several seconds in native Applesoft but is almost instantaneous in accelerated mode. Look at the demo disk in Releases for examples of games and demos that demonstrate examples of what is possible when using the accelerator.   
 7. Use BENCH to explore accelerator performance and NATIVE to return to the native command prompt.
 The accelerator autosaves edits to flash. NEW, LOAD, IMPORT and EXPORT can replace program contents. Save important work to a separate disk file before switching or experimenting.
 
