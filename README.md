@@ -35,7 +35,7 @@ The accelerator autosaves edits to flash. NEW, LOAD, IMPORT and EXPORT can repla
 
      All AppleSoft commands should be supported.  In addition, while in accelerator mode you can type HELP / HELP BASIC / HELP DISK / HELP MODE	On-screen command guides.  VERSION will tell you the current version you are using and BENCH will show you the built in speed tests.  Switching back to native AppleSoft is NATIVE and starting the accelerator again is booting PR#n.  How does it work?
 
-The RP2350 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock so it's BASIC interpreter is much faster than the 1MHz 6502. 
+The RP2350 serves the slot ROM and mailbox on the Apple II bus while its interpreter evaluates BASIC. The Apple II remains responsible for its original hardware and native disk routines. The firmware uses both RP2350 cores and a configured 200 MHz system clock so it's BASIC interpreter is much faster than the 1MHz 6502. Here is a video of it in action: https://youtu.be/gAHZIg0Qcnk?si=LrwIVSv4_ctpGlKX
 
 Feedback and contributions:
 Please report issues through this repository's Issues tab. Include firmware version (VERSION), Apple II model, card and slot, disk operating system, storage device, exact commands or minimal BASIC program, expected native behavior, and actual accelerator behavior. Screenshots of errors and comparative BENCH results are welcome.
