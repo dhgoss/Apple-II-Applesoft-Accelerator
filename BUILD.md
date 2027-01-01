@@ -31,6 +31,3 @@ not an older accelerator firmware version. To rebuild the slot ROM from its
 included assembly source instead, install cc65 (cl65 on PATH) and set
 `-DACCEL_USE_PREBUILT_FIRMWARE_ROM=OFF`. The generic Linux and PowerShell
 build scripts use this source-ROM build path.
-
-The A2Pico interface is vendored under `vendor/a2pico/` with its original
-copyright and MIT license notices intact.

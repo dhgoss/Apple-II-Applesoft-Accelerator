@@ -208,20 +208,13 @@ static void process_key(uint8_t c) {
 }
 
 int main(void) {
-    busctrl_hw->priority = BUSCTRL_BUS_PRIORITY_PROC1_BITS;
+    a2pico_init(board);
 
-    /* R24.7 cold-start fix: bring up the Apple bus service before doing any
-       potentially slow BASIC/persistence initialization.  A cold Apple II can
-       reach the BASIC prompt and issue PR#n while core 0 is still restoring
-       the accelerator program from flash; core 1 must already be able to serve
-       Cn00/C800 by then. */
-    set_sys_clock_khz(200000, false);
     mb_init();
     session_request = 0;
     session_ack = 0;
     active_slot = 0;
     app_ready = false;
-    multicore_launch_core1(board);
 
     text_console_init();
     applesoft_init();
