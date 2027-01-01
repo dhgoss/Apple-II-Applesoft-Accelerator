@@ -1,7 +1,7 @@
 # Apple-II-Applesoft-Accelerator
-RP2350 Applesoft BASIC accelerator firmware for the Apple II and A2Pico2Lite, with native mode and ProDOS support.  Write high speed graphics games and apps in BASIC with the power of the Raspberry Pi RP2350 dual Arm Cortex‑M33 core microcontroller on your      Apple ][!
+RP2350 Applesoft BASIC accelerator firmware for the Apple II and any A2Pico2(Lite), with native mode and ProDOS support.  Write high speed graphics games and apps in BASIC with the power of the Raspberry Pi RP2350 dual Arm Cortex‑M33 core microcontroller on your      Apple ][!
 What is it?
-The Applesoft Accelerator is firmware for the A2Pico2Lite Apple II peripheral card that was designed by Oliver Schmidt and Ralle Palaveev https://github.com/oliverschmidt/a2pico.git. It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.  Write high speed games and programs in Applesoft BASIC with speeds that were only possible before with 6502 assembly. 
+The Applesoft Accelerator is firmware for the A2Pico2(Lite) Apple II peripheral card that was designed by Oliver Schmidt and Ralle Palaveev https://github.com/oliverschmidt/a2pico.git. It runs an Applesoft-compatible interpreter on the RP2350 while using the Apple II's keyboard, display, speaker and supported disk services. It is a BASIC accelerator, not a general-purpose 6502 CPU accelerator or a complete Apple II emulator.  Write high speed games and programs in Applesoft BASIC with speeds that were only possible before with 6502 assembly. 
 
 Enter accelerator mode with PR#n (where n is the card's slot). Enter NATIVE to return to the original Apple II Applesoft BASIC. A distinctive inverse > cursor indicates accelerated mode. No changes to the Apple II motherboard or its Applesoft ROM are required when using the supported card.
 Features:
@@ -17,7 +17,7 @@ Features:
 Hardware and requirements
 
 - A slot-equipped Apple II-family computer (Apple II/II+, IIe or IIgs are intended targets)
-- An A2Pico2Lite card. Can be purchased here: https://jcm-1.com/product/a2pico2lite-multi-function-card/ or https://apple2.co.uk/Products#a2pico2lite-smd
+- Any A2Pico2(Lite) card. Can be purchased here: https://jcm-1.com/product/a2pico2lite-multi-function-card/ or https://apple2.co.uk/Products#a2pico2lite-smd
 - You can also purchase a preprogrammed and tested card from me here: https://www.ebay.com/itm/900200028227
 - A USB data cable and a computer for installing firmware.
 - ProDOS with BASIC.SYSTEM for the supported disk commands; a working disk controller or equivalent storage device, such as Floppy Emu connected to a compatible controller.
@@ -25,7 +25,7 @@ Hardware and requirements
 Quick start
 1. Back up BASIC programs and any existing firmware before changing the card. Power off the Apple II and remove the card before USB flashing.
 2. Download https://github.com/dhgoss/Apple-II-Applesoft-Accelerator/releases/tag/RP2350_R24.43.8.UF2
-3. Hold the A2Pico2Lite BOOTSEL button while connecting USB to the computer. Release it when the removable boot drive appears. Copy the UF2 onto that drive. It should eject/restart automatically.
+3. Hold the A2Pico2 BOOTSEL button while connecting USB to the computer. Release it when the removable boot drive appears. Copy the UF2 onto that drive. It should eject/restart automatically.
 4. Disconnect USB. With the Apple II powered off, install the card in an available supported slot. Slots 1, 2, 4, 5 and 7 are good starting choices; avoid slot 3 on IIe/IIgs, and leave slot 6 free if it contains your disk controller. On IIgs, configure the corresponding slot for the external card where applicable.
 5. Power on the Apple II, boot ProDOS if disk access is needed, and enter PR#n at the native Applesoft prompt, substituting your card's actual slot number. For example, for slot 7:
    PR#7

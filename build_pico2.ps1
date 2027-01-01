@@ -22,7 +22,7 @@ if (-not (Test-Path (Join-Path $env:PICO_SDK_PATH "external/pico_sdk_import.cmak
     throw "PICO_SDK_PATH does not look like a Pico SDK checkout: $env:PICO_SDK_PATH"
 }
 
-cmake -S . -B $BuildDir -G Ninja -DPICO_BOARD=pico2
+cmake -S . -B $BuildDir -G Ninja -DPICO_BOARD=a2pico2
 cmake --build $BuildDir
 
 $Uf2 = Join-Path $BuildDir "AppleSoftAccel.uf2"

@@ -9,9 +9,9 @@ FetchContent_Declare(a2pico
         )
 FetchContent_MakeAvailable(a2pico)
 
-# A2Pico2Lite uses Raspberry Pi Pico 2 / RP2350.
+# A2Pico2 uses Raspberry Pi Pico 2 / RP2350.
 if(NOT DEFINED PICO_BOARD)
-    set(PICO_BOARD pico2 CACHE STRING "Pico SDK board" FORCE)
+    set(PICO_BOARD a2pico2 CACHE STRING "Pico SDK board" FORCE)
 endif()
 
 # Use either a project-local import file or a normal Pico SDK path.
@@ -38,7 +38,7 @@ pico_sdk_init()
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
 
 if(NOT PICO_RP2350)
-    message(FATAL_ERROR "This build targets A2Pico2Lite/Pico 2. Configure with -DPICO_BOARD=pico2.")
+    message(FATAL_ERROR "This build targets A2Pico2(Lite). Configure with -DPICO_BOARD=a2pico2.")
 endif()
 
 option(ACCEL_USE_PREBUILT_FIRMWARE_ROM "Use the bundled prebuilt Apple II slot ROM" OFF)

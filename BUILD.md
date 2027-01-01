@@ -1,6 +1,6 @@
 # Applesoft Accelerator R24.43.8
 
-Current firmware source for the RP2350 (Raspberry Pi Pico 2 / A2Pico2Lite).
+Current firmware source for the RP2350 (Raspberry Pi Pico 2 / A2Pico2(Lite)).
 The firmware source and build configuration are unchanged from R24.43.8.
 
 ## Build
@@ -18,7 +18,7 @@ The result is `build_r24438/AppleSoftAccel.uf2`.
 From the project directory:
 
 ```sh
-cmake -S . -B build -G Ninja -DPICO_BOARD=pico2 -DACCEL_USE_PREBUILT_FIRMWARE_ROM=ON
+cmake -S . -B build -G Ninja -DPICO_BOARD=a2pico2 -DACCEL_USE_PREBUILT_FIRMWARE_ROM=ON
 cmake --build build --parallel
 ```
 
