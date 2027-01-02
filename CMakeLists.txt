@@ -2,9 +2,16 @@ set(PROJECT_NAME AppleSoftAccel)
 
 cmake_minimum_required(VERSION 3.13...3.27)
 
-# A2Pico2Lite uses Raspberry Pi Pico 2 / RP2350.
+include(FetchContent)
+FetchContent_Declare(a2pico
+        GIT_REPOSITORY https://github.com/oliverschmidt/a2pico.git
+        GIT_TAG main
+        )
+FetchContent_MakeAvailable(a2pico)
+
+# A2Pico2 uses Raspberry Pi Pico 2 / RP2350.
 if(NOT DEFINED PICO_BOARD)
-    set(PICO_BOARD pico2 CACHE STRING "Pico SDK board" FORCE)
+    set(PICO_BOARD a2pico2 CACHE STRING "Pico SDK board" FORCE)
 endif()
 
 # Use either a project-local import file or a normal Pico SDK path.
@@ -31,7 +38,7 @@ pico_sdk_init()
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
 
 if(NOT PICO_RP2350)
-    message(FATAL_ERROR "This build targets A2Pico2Lite/Pico 2. Configure with -DPICO_BOARD=pico2.")
+    message(FATAL_ERROR "This build targets A2Pico2(Lite). Configure with -DPICO_BOARD=a2pico2.")
 endif()
 
 option(ACCEL_USE_PREBUILT_FIRMWARE_ROM "Use the bundled prebuilt Apple II slot ROM" OFF)
@@ -44,9 +51,6 @@ if(NOT ACCEL_USE_PREBUILT_FIRMWARE_ROM)
 endif()
 
 add_executable(${PROJECT_NAME})
-
-# Vendor the current upstream A2Pico2Lite interface so no separate checkout is required.
-add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/vendor/a2pico" a2pico)
 
 set(FIRMWARE_ROM "${CMAKE_CURRENT_BINARY_DIR}/firmware.rom")
 if(ACCEL_USE_PREBUILT_FIRMWARE_ROM)

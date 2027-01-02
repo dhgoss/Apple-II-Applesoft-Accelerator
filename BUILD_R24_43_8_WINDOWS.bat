@@ -13,7 +13,7 @@ if errorlevel 1 (
     pause
     exit /b 1
 )
-cmake -S . -B build_r24438 -G Ninja -DPICO_BOARD=pico2 -DACCEL_USE_PREBUILT_FIRMWARE_ROM=ON
+cmake -S . -B build_r24438 -G Ninja -DPICO_BOARD=a2pico2 -DACCEL_USE_PREBUILT_FIRMWARE_ROM=ON
 if errorlevel 1 goto fail
 cmake --build build_r24438 --parallel
 if errorlevel 1 goto fail
